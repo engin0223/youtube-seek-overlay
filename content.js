@@ -15,21 +15,11 @@
   let timer = 0;
   let nudge = 0;
 
-  // Keep the bottom bar up during a burst. The class forces it visible; the
-  // synthetic mouse move makes YouTube refresh the progress bar and time,
+  // Keep the bottom bar up during a burst. The class forces it visible
   // and lets it auto-hide on its usual delay afterwards.
   function keepControls(player) {
     player.classList.add('yss-seeking');
     // Deferred so it runs after YouTube has handled the key press.
-    setTimeout(() => {
-      const box = player.getBoundingClientRect();
-      nudge = 1 - nudge; // YouTube may ignore a pointer that hasn't moved
-      player.dispatchEvent(new MouseEvent('mousemove', {
-        bubbles: true,
-        clientX: box.left + box.width / 2 + nudge,
-        clientY: box.top + box.height / 2,
-      }));
-    }, 0);
   }
 
   // YouTube adds this class during a keyboard seek to hide the bottom bar.
