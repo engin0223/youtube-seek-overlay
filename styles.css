@@ -1,0 +1,63 @@
+.html5-video-player .yss-badge {
+  position: absolute;
+  top: 50%;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.62);
+  color: #fff;
+  font: 500 15px/1 "YouTube Sans", Roboto, Arial, sans-serif;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+  user-select: none;
+  opacity: 0;
+  transform: translateY(-50%) scale(0.92);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.html5-video-player .yss-back { left: 6%; }
+.html5-video-player .yss-forward { right: 6%; }
+
+.html5-video-player .yss-badge.yss-visible {
+  opacity: 1;
+  transform: translateY(-50%) scale(1);
+  transition-duration: 0.1s;
+}
+
+.yss-arrows { width: 36px; height: 14px; fill: currentColor; }
+.yss-back .yss-arrows { transform: scaleX(-1); }
+.yss-arrows path { opacity: 0.35; }
+.yss-pulse .yss-arrows path { animation: yss-chase 0.45s ease-out; }
+.yss-pulse .yss-arrows path:nth-child(2) { animation-delay: 0.1s; }
+.yss-pulse .yss-arrows path:nth-child(3) { animation-delay: 0.2s; }
+
+@keyframes yss-chase {
+  40% { opacity: 1; }
+}
+
+.html5-video-player.ytp-fullscreen .yss-badge {
+  width: 116px;
+  height: 116px;
+  font-size: 20px;
+}
+.html5-video-player.ytp-fullscreen .yss-arrows { width: 50px; height: 20px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .html5-video-player .yss-badge { transform: translateY(-50%); transition: opacity 0.1s; }
+  .html5-video-player .yss-badge.yss-visible { transform: translateY(-50%); }
+  .yss-pulse .yss-arrows path { animation: none; }
+  .yss-arrows path { opacity: 1; }
+}
+
+/* Keep the bottom bar visible while seeking */
+.html5-video-player.yss-seeking .ytp-chrome-bottom,
+.html5-video-player.yss-seeking .ytp-gradient-bottom {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
