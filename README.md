@@ -1,4 +1,4 @@
-# YouTube Stacking Seek Overlay
+# YouTube Seek Overlay
 
 chrome extension that brings back the old skip overlay on youtube video.
 
