@@ -18,7 +18,7 @@
   user-select: none;
   opacity: 0;
   transform: translateY(-50%) scale(0.92);
-  transition: opacity 0.25s ease, transform 0.25s ease;
+  transition: opacity 0.2s ease, transform 0.2s ease;
 }
 
 .html5-video-player .yss-back { left: 6%; }
@@ -27,7 +27,7 @@
 .html5-video-player .yss-badge.yss-visible {
   opacity: 1;
   transform: translateY(-50%) scale(1);
-  transition-duration: 0.1s;
+  transition-duration: 0.275s;
 }
 
 .yss-arrows { width: 36px; height: 14px; fill: currentColor; }
@@ -49,8 +49,8 @@
 .html5-video-player.ytp-fullscreen .yss-arrows { width: 50px; height: 20px; }
 
 @media (prefers-reduced-motion: reduce) {
-  .html5-video-player .yss-badge { transform: translateY(-50%); transition: opacity 0.1s; }
-  .html5-video-player .yss-badge.yss-visible { transform: translateY(-50%); }
+  .html5-video-player .yss-badge { transform: translateY(-50%); transition: opacity 0.2s; }
+  .html5-video-player .yss-badge.yss-visible { transform: translateY(-50%); transition-duration: 0.275s; }
   .yss-pulse .yss-arrows path { animation: none; }
   .yss-arrows path { opacity: 1; }
 }

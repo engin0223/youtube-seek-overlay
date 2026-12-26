@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const BURST_MS = 700;
+  const BURST_MS = 1500; // How long to keep the badge visible after the last key press.
   const STEPS = { ArrowLeft: -5, ArrowRight: 5, KeyJ: -10, KeyL: 10 };
   const SVG_NS = 'http://www.w3.org/2000/svg';
 
