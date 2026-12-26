@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "YouTube Stacking Seek Overlay",
+  "name": "YouTube Seek Overlay",
   "version": "1.2.0",
-  "description": "Shows a stacking skip counter when you seek with the arrow keys or J and L.",
+  "description": "Shows a skip counter when you seek with the arrow keys or J and L.",
   "content_scripts": [
     {
       "matches": ["https://www.youtube.com/*"],
