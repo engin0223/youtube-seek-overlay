@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "YouTube Seek Overlay",
-  "version": "1.2.0",
+  "version": "1.0.0",
   "description": "Shows a skip counter when you seek with the arrow keys or J and L.",
   "content_scripts": [
     {
